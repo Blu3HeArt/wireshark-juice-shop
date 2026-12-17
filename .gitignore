@@ -1,0 +1,7 @@
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+.env
+*.key
